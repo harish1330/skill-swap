@@ -1,0 +1,133 @@
+{
+  "typography": {
+    "font_family": {
+      "headings": "Plus Jakarta Sans, sans-serif",
+      "body": "Inter, sans-serif",
+      "mono": "JetBrains Mono, monospace"
+    },
+    "scale": {
+      "h1": "text-4xl md:text-6xl font-bold tracking-tight",
+      "h2": "text-3xl md:text-4xl font-semibold tracking-tight",
+      "h3": "text-2xl font-semibold tracking-tight",
+      "body_lg": "text-lg leading-relaxed",
+      "body_base": "text-base leading-relaxed text-slate-600",
+      "caption": "text-sm text-slate-500"
+    },
+    "imports": [
+      "@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap');"
+    ]
+  },
+  "colors": {
+    "theme": "light",
+    "palette": {
+      "primary": {
+        "DEFAULT": "#4F46E5",
+        "foreground": "#FFFFFF",
+        "hover": "#4338CA"
+      },
+      "secondary": {
+        "DEFAULT": "#F1F5F9",
+        "foreground": "#0F172A",
+        "hover": "#E2E8F0"
+      },
+      "accent": {
+        "DEFAULT": "#F8FAFC",
+        "foreground": "#0F172A"
+      },
+      "background": "#FFFFFF",
+      "foreground": "#0F172A",
+      "muted": {
+        "DEFAULT": "#F8FAFC",
+        "foreground": "#64748B"
+      },
+      "border": "#E2E8F0",
+      "input": "#E2E8F0",
+      "ring": "#4F46E5"
+    },
+    "semantic": {
+      "success": "#10B981",
+      "warning": "#F59E0B",
+      "error": "#EF4444",
+      "info": "#3B82F6"
+    }
+  },
+  "layout": {
+    "container": "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8",
+    "spacing": {
+      "section_gap": "py-16 md:py-24",
+      "element_gap": "gap-6 md:gap-8"
+    },
+    "grids": {
+      "bento_dashboard": "grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-4",
+      "masonry_feed": "columns-1 md:columns-2 lg:columns-3 gap-6 space-y-6",
+      "hero_tetris": "grid grid-cols-1 md:grid-cols-12 gap-4 md:gap-8"
+    },
+    "radius": {
+      "default": "rounded-xl",
+      "button": "rounded-full",
+      "card": "rounded-2xl"
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-primary text-primary-foreground hover:bg-primary/90 h-11 px-8 rounded-full font-medium transition-all hover:shadow-lg hover:-translate-y-0.5",
+      "secondary": "bg-white border border-slate-200 text-slate-900 hover:bg-slate-50 h-11 px-8 rounded-full font-medium transition-all",
+      "ghost": "hover:bg-slate-100 text-slate-700 hover:text-slate-900 h-10 px-4 rounded-lg"
+    },
+    "cards": {
+      "base": "bg-white border border-slate-100 shadow-sm hover:shadow-md transition-all duration-300 rounded-2xl p-6",
+      "interactive": "group cursor-pointer hover:border-primary/20 hover:shadow-lg hover:-translate-y-1 transition-all duration-300"
+    },
+    "inputs": {
+      "base": "h-11 rounded-lg border-slate-200 bg-slate-50/50 focus:bg-white focus:ring-2 focus:ring-primary/20 transition-all"
+    },
+    "badges": {
+      "skill": "inline-flex items-center px-3 py-1 rounded-full text-xs font-medium bg-slate-100 text-slate-700 border border-slate-200",
+      "status_active": "bg-emerald-50 text-emerald-700 border-emerald-100",
+      "status_pending": "bg-amber-50 text-amber-700 border-amber-100"
+    }
+  },
+  "assets": {
+    "images": {
+      "hero_main": "https://images.unsplash.com/photo-1753162658596-2ccba5e4246a?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "hero_secondary": "https://images.unsplash.com/photo-1758522275018-2751894b49c8?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "avatars": [
+        "https://images.unsplash.com/photo-1675186914580-94356f7c012c?crop=entropy&cs=srgb&fm=jpg&q=85",
+        "https://images.unsplash.com/photo-1658909835269-e76abd3ffb5d?crop=entropy&cs=srgb&fm=jpg&q=85",
+        "https://images.unsplash.com/photo-1652772589253-c1ab2308fbf4?crop=entropy&cs=srgb&fm=jpg&q=85"
+      ],
+      "placeholders": {
+        "skill_coding": "https://images.unsplash.com/photo-1735639013995-086e648eaa38?crop=entropy&cs=srgb&fm=jpg&q=85",
+        "skill_art": "https://images.unsplash.com/photo-1758522274298-f092e053bd03?crop=entropy&cs=srgb&fm=jpg&q=85"
+      }
+    },
+    "icons": {
+      "library": "lucide-react",
+      "style": "stroke-width={1.5} className='w-5 h-5'"
+    }
+  },
+  "visual_enhancers": {
+    "glassmorphism": "backdrop-blur-xl bg-white/80 border border-white/20 shadow-sm",
+    "gradients": {
+      "hero_fade": "bg-gradient-to-b from-slate-50 to-white",
+      "primary_glow": "bg-gradient-to-r from-indigo-500/20 to-purple-500/20 blur-3xl"
+    },
+    "animation": {
+      "hover_lift": "transition-transform duration-300 hover:-translate-y-1",
+      "fade_in": "animate-in fade-in duration-500 slide-in-from-bottom-4"
+    }
+  },
+  "universal_guidelines": [
+    "Use 'Plus Jakarta Sans' for all headings to establish a modern, friendly tech brand.",
+    "Use 'Inter' for body text for maximum legibility.",
+    "Primary Action Color is Indigo (#4F46E5). Use it for 'Request Exchange' and 'Sign Up' buttons.",
+    "Never use pure black (#000000). Use Slate-900 (#0F172A) for text.",
+    "Cards must have generous padding (p-6 or p-8). Do not cram content.",
+    "Use 'Bento Grid' layouts for the dashboard stats and profile skills section.",
+    "All interactive elements must have a hover state (color shift or lift).",
+    "Use 'Sonner' for all toast notifications.",
+    "Ensure all images have 'object-cover' and rounded corners.",
+    "For the 'Exchange Request' flow, use a 'Ticket' or 'Contract' visual metaphor (border-dashed, paper texture bg)."
+  ]
+}
+

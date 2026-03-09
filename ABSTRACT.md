@@ -1,0 +1,4 @@
+# SkillSwap – Abstract
+
+SkillSwap is a skill-exchange web application designed to connect learners and mentors for peer-to-peer knowledge sharing. Users register and maintain a profile describing the skills they can teach and the skills they want to learn. The platform provides a browsing and matching experience, allowing users to discover suitable partners, initiate exchange requests, and manage exchanges through accept/deny workflows. Once an exchange is accepted, participants can communicate through in-app messaging to coordinate sessions and learning goals. The project is implemented with a React (Vite) frontend and a FastAPI backend connected to MongoDB, offering JWT-based authentication, modular REST APIs, and a clean responsive user interface with animations for a modern user experience.
+
